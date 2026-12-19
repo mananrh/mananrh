@@ -4,7 +4,7 @@
 
 <a href="https://github.com/mananrh?tab=repositories"><img src="assets/projects.svg" alt="Projects: flow, mananrh, koegnigsegg-jesko, studio-vale" width="100%"></a>
 
-<img src="assets/game.svg" alt="Contribution Invaders: a rocket shoots the green contribution cells" width="100%">
+<img src="[assets/game.svg](https://raw.githubusercontent.com/mananrh/mananrh/refs/heads/main/assets/game.svg)" alt="Contribution Invaders: a rocket shoots the green contribution cells" width="100%">
 
 <a href="https://github.com/mananrh?tab=repositories"><img src="assets/signal.svg" alt="Profile Signal: 1 star, 28 contributions, 4 repos, 0 followers" width="100%"></a>
 
