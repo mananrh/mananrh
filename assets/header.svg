@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="mananrh - College student, developer in progress, curious about tech and business">
+  <title>mananrh - College student, developer in progress, curious about tech and business</title>
+  <defs>
+    <linearGradient id="hBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#1e3a5f" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="hInner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#1e3a5f" stop-opacity=".35"/>
+    </linearGradient>
+    <filter id="hBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <clipPath id="hClip"><rect x="10" y="10" width="800" height="210" rx="22"/></clipPath>
+  </defs>
+  <rect x="10" y="10" width="800" height="210" rx="22" fill="#080c12"/>
+  <g clip-path="url(#hClip)" filter="url(#hBlur)" opacity=".85">
+    <circle cx="170" cy="30" r="70" fill="#2563eb">
+      <animate attributeName="cx" values="150;230;150" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="40" r="70" fill="#16a34a" opacity=".45">
+      <animate attributeName="cy" values="30;70;30" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="490" cy="210" r="80" fill="#7c3aed" opacity=".55">
+      <animate attributeName="cx" values="410;570;410" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="10" y="10" width="800" height="210" rx="22" fill="none" stroke="url(#hBorder)" stroke-width="1.3"/>
+  <rect x="30" y="30" width="760" height="170" rx="16" fill="#060a10" fill-opacity=".55" stroke="url(#hInner)" stroke-width="1.1"/>
+  <!-- avatar -->
+  <defs><clipPath id="avClip"><circle cx="106" cy="104" r="37"/></clipPath></defs>
+  <circle cx="106" cy="104" r="42" fill="none" stroke="#3b82f6" stroke-width="2.5">
+    <animate attributeName="stroke-opacity" values="1;.45;1" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <image href="data:image/jpeg;base64,/9j//gAQTGF2YzYwLjMxLjEwMgD/2wBDAAgICAkICQsLCwsLCw0MDQ0NDQ0NDQ0NDQ0ODg4REREODg4NDQ4OEBARERITEhERERETExQUFBgYFxccHB0iIin/xACIAAAABwEBAAAAAAAAAAAAAAAABgUDBAIBBwgBAAIDAQEAAAAAAAAAAAAAAAABBAMCBQYQAAICAgEDBAEDAwUAAwEAAAABAgMEESESMQVRBkETFHFhIpEVUnIWMjQjM4EkQhEAAgIBBAICAgMBAQAAAAAAAAEDAhESMQQhQRNRFEJhInEyBSP/wAARCADeAN4DASIAAhEAAxEA/9oADAMBAAIRAxEAPwDiwDDS4waAw0ALF4wlN6SJGLiWZEuEGjG8fTix6rNF0UNpP6Kryqn9iPi+KnZpvhC7DGx8Rcy5ImT5SFacawu351lj5ZI1Rw7PsoxeTfYM13loV8R5Ee/y0p/AhSsbZRtsj35NrltYq1J88xyIzv2MA0UN5Ldh37WD7GNgEaHftZdWjABiyTYZbiKNPk5QfYQSy2zSs0ZaTDrR5hS4kTXHHy1/y5CPBNE2vInX2ZKpy7Lp7FFoa7irleJlFuUORFnXKD5Qv43ldcT5J9mPRmR3HWy7THLs+zGq1N9gmgJ+Vgzob44E98EW9LUeGSK2V10WAVAZyPssAwAAQgGGlKLDVyKuD4+eRJccAwMGV8k9cBktuqwKumOurRJhi1fyt0kUSyaeq9tlm6PHV6WuoLeb5Kdza3wQ8vLndJvYnttjl5H406MxxebdjkrG/ka2ABF/suAaYaJmkAAACHgAAGoELIAItosoGjLMUR+MC0YjgCAixmgaACyZNx8udT7kEsh1s6dpg0nuG2rIqy4dMtbEfO8e4fyj2INdkq3tMMWLlwyIdEydHNWVab7/ACR7UdHqrt8BQaaYBc8hgOG5RXAhtaKZI3G/0XUvrQDTAFeTRDJ2HiyyJoi1Vuckg5YdEMSjrffQQx+y36CW+iv7HZSr8dRpa6tBQy8qV0m2yTn5krpvngR29ls8v4V8FcVMfyfkHVswACIXGgAAQAAAABkBpJxKHkWKK+Q5S9rWRxvt18bFa6rub0thELRH76JU2OLXZmRgaW2UYZiQ+ogSRcZkGgaJ2NhW5L1BNj2X427EW5pozlDSEw00wANNMNGDBsdqtdb2hoA8iDTjXxyq+iXcQ/IYjqk2lwNUXSpkmGPUM2j99E+KRTV0P/RHvX121LYJm9AJGTS6ZtEUi2TrZpl9balkWPE4nVLqa4Q/5XL0vri+wo8YePL1CblWuybeyTb/AMI3X8mVL/1vnwRpy2yoAEDckANAAYYAAw0QwAZYdoqldNRS3yABs9r4DuujJr5R3CrEU8f6+n4Cn7M8M4RjKS9DrNeLBJcHL5kjdsLwTeP0nk4b5v2jbO1yrj3Eqv2blTX/ABZ6OePVLvFf0MWPUu0V/QVeVaqSKbRqzZ54fszJS/4shx9q5as04Pv6HpV01f4r+hn4mO+ehf0NfcujLi6OY+D9uxxIKU4cib7vwFKjqhHWjsLxYNcJBU9yeM+zFlr0KVNe102WqqVDzQ1ptehhO8hjui+a18kE7C7SIb3AaAAgYAGmGhAFTx+T9cul9mJZsW4tM1SzpbInXKwxe8njfZDrSCs009ByxbFkUdL9At5lDrtaJ01fbWrW/kojehtPYUfMZHwmFWT2KGfc7JITSNyJPZbJfFXRXBoAAKEWbANAAYZMNNN7CMlF3Dz7W8Z+TfFtbWwoYlDvsjFHe/aHifx64yaKp76Kl0SyH/xOFDGpiktcIV+w3VxErO+EO7OO228skrrYf2aRVkV+pZ3w1vZnAYHwJ6Ikcmqb0mWeRXF6bGMlxkM5NKyK5RfoMflVb1smVyT7DZmy6PPPvHxTxb5TiuDnp6T93eK/Lx5SS50edsyh490oP4bOnx5c0IklcEUAAEhMrNAYjRgAAADAUvHXdE9E7Ox/smmhCrl0TTDbRq6CZP4l13kjzrOMHPrX1MaLPkwgEswADdAhANii6gXUNDDIOkbkPt6QzBdc0gFuGr2zhO++L18nonxNCppiv2OXe0fH9FcZtHVMabjpHO5N9Tx8EqOuEKVtrhrRCvolkcpkuUPsJNNXSQyzAh14tvVrbFC3HkqmvkU+hGOOxM0FzCxrI2PZLy8ScuYsVlWl2LaAAswxLVLqbfAsY85J6JrimhmNemAF8upX0SXfg83+7sL8bLk9a22el9fwaOK+/sBt9ei7jPEmCiRHIjDX/Ew6xFAjTDQAAAAGBjDJ463/AMgtinhW9MNG6W0hjIWDDX3NRhGjNF0jUhxRAReK4LGopN6QxDE2xQ8TjPIyIL90JUnth39p43XfF6+UZs8Vyarudd8Pi/j48Vr4F+G0yPjw1CK/YVa6dnIkebMnJYQ9XbrRPhYtckeNCReUNIqGSPsQPsQmyUzP5i3AVFNFtkGHUSYhsA6aYjQAtHuFD3ZgLIxZvXZMNyZGzqVdRJNb4Y620PKMXWTyTmVOm+UX6kYNXunC/GzZtL5CqdqN6qJkNrsBpgDYjQGbAIDR6iWkNFq3pDGhK1s1IdSLdIANb0PJbKNDkQMm9iNZIfmyFN8jAEeZI6z7Nxe0tHKqFuyK/c7v7SoVdEX+yKOQ8ULY1lh4ojrQr1y0JcCZW3s5TJgqx0y+tkeDJMSsCnQmD60OG6ABvpN0X0YMDDQAAAIEuYtARqEDOF+/MVRsctHKmd79+YylS5aOCz4k0dbi21VIcm5mwbMASSs0AACA0vV2G/gfx03EY0QEamZLaejEx7Cf6LNG9jNmAIpYyKxybGgAm+Ph13xX7noLwFX140P0RwvwcFLKjv1PQfjYqOPD9EROS8IlQixWTU9EGHckvsc9l5PhbFLki5HmcfH7yX9Qv+Uz3RU9M5JneWvuvac3rZqONyMzZ6Ts8/deNH/+kRn7yx18o43CzrXMmOdMP8i311XgaWfJ2Wv3djy+ULWJ5mjJ7SXJ5+3rtIW/E51lNi/k9CcSeyE+vJ32Mk1tFgseM8zVbFRclsMcZKa2iNarQ0xwsjDY9zIwl+86evEl+h5tvjq2a/c9Ve46Fbhz/Q8v+Sh0ZNi/c6HBe5Em3IAAMwnlRcBhoAY+wqYNfVWJcgyeOq/8jdK6gzgL2ZT9c0QXwGXytHUupfAXJFvIpovhFcdtVclEy3wYka+Cg2R5jQ5IbEPAYPb/AP2o/qegsH/4Ifojz77fl05Ud+p6BwJbx4foiHyiRCKcOWSrHqBErY7ZPaIG5ICx5iLsql/9nGM+uyGRLv3O45sdxYSbvH132va5Lo5nF29hepy7HPVZavUt+RZ+50H/AG/B/AP9uQ9CyvPituC4cq+Qgfba/UMPi6LrH8hjj7ehxwL+HgVYkerXYzJzo9kOvDkzliFXG/DnGW38HVvCZDyMeLZy/Nyfuu+uK+Tpft6p1Yy36GLPVHkzjTbAYgIqixGNEDzHOHZ/pZ5a84unLs/Vnqfyy/8AyT/0nln3B/27P9RO4P5EWURjSsexY6CZUDZbaKGrWg7z3sLPwOVJ2WJINlbVEEhC8bT12dRJ8jlqFiS+CfxKLvVt4KOQ8YwSqJxzMeS+Qs31OuxokeJy/qnpvhit5HHUkrYoSxPE3+Q2vXIl4EFUS1srLHl6C5iOM1pk76IP4OTeZxtpnRpx1dZQTXjz9DPxZ+gc1iQfwOrDh6Ff2Sz6gW/GUzqvi/3O2+O8hXDHim+dI51HHjF8InwsmlpMplmVy2nH0nRP7pWvkyXlYeoQPsn6glOz1I+Sz1BxyPJVyXcQXlRdvDEWd7rX8mIN/kvrt7jdXIsGo9MT3OtY81OKH2mc+wPcMYpKTDFHztUorlEG/FkT6RK+3H8hhi2Oz10chXfnKvVAl5T7o8MyuLJu0J8mllhMUsfHx439b13DrjeTohFRTRy77p73sdWTYvkl6npwRvSn2dcj5Kr1Q6vI0+qOSRzrfVj359vqzOQ9GTpPk/IVTxZpNdjzn5fEsuypvW9s6DLNtmmm2QvqhJ7ki6Gf05/ZXbiajnP9ut/xZn9uu9GdK+ir/FA/Hh/ii/7pj6ZzJ+Ou12ZHePJSUWdFz5U0we0thVord1znr+KJfGktyLJLYj8mGsFR+mEcajb4egpZdzttbFvy2VGP8IsLLe3s6091GlWvjc50VXbLZkJuEk0HHx2XHJq+uYSiXi5EqJp7IsV/XfPgkyU11x5DBfVLEt2u2xYx5RuimM1WV59OuN6IEZTw7dPtsObxVLXXQOLyHHbRYMUYaL6KUXxuimmSNHBsnV4Z2qtWWUU0DWixhk0WRGss6fkf2MTrViGjLEHNyJSYgXKUmG2eGpPsN/26D+C+l1Uj3j1BTg7I+op1WWtd2LcfGw9CRDx8Y/Bd9ivwV/XYjRVr1ywyYUmorZkcaC+CTGCRVLPqWEiyPj6XlkuMi/URlwOJ7ImOiYSFJF3NDCNUDGBj6mi6khlQNUWAZJHUhu/JjRBtjFt0KItyYVMzMsyp9MexukLmawYkkUabZuVkPMs0uVsrkWxw6uOGWrhDErcn3Cvn5crpvng9Nx4K8OPPk4Esz5F8eCJk3fdNsjmlSh2d7Nm6rSsFTTAGTQoYebPGmueA3qVPkKuNdWggE/EzZ40lpkiGZx9PtMpki19rdC+nbhT096F7Hy4WxXPJApyKM+tKWuoh249uLLcexjlcOsy1RlnH5donpuGXZgi4+fviXcVYTU1tM4l4rRvDTOxSWsi6ZdmoGjdGEbwDgGwaBoA2NUtFurZXpAoiHk3qZfgpo3pMjyX2jVLQ30g6RBkd+wsrtDHSUl/FbY8ZDwTleN3ZkKY7bEO/OjDhPkTv/fMl86JEPFvM8JEeaekay2ScrMnlT6Yb0x2uqvEh1Ta2V3Rgw29dQWs7yEr5PT4O7DxYuLTL/wBHGmnvyLdbDmf5B2yaT4EZvZVvZhVJI5H2bpGqLosYYArNmAAAAAAAAAfqyJ0yTTYaMPysbYqNoUDVJrlFtJbR/wBGL0Vg9WYdd/8AKpkVPIxX8tCHi591TSTDRj5LyI/yiiS6x8lf5wUK9+P3nIKvJp8S4J0MuE13Id2DXJb7CXZD6ezZAm/56p5J0POtZBnUt/JvUFaObZEkwz7EjnWg0vcnUm1eAwdTLKWxE/PsYPz7EV6DesXtgQhf3Cwq/IWB68j1i91pFJZMILloLVmfbIpHqu7tlteLq8lVuRp8Czd5OCX8RMnlZGRwkyVTgwfL5HLZrGi+mK4OpD/za9PJz5ufZ9LoYqwVH+drK5XkasaPTXoRMvyV1u1vQkSnKfdktyUgWmte/kiKtpXlsk5OXO5ttkI0wiWta7y2SUlVdAAABgYAAAAH/9k=" x="69" y="67" width="74" height="74" clip-path="url(#avClip)" preserveAspectRatio="xMidYMid slice"/>
+  <!-- text -->
+  <text x="170" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#7b8aa3">@mananrh</text>
+  <path d="M170 76 Q260 62 395 84" stroke="#5b8def" stroke-width="1.4" fill="none" opacity=".55"/>
+  <text x="170" y="122" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="-1">mananrh</text>
+  <text x="170" y="146" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c3cbd8">College student | Developer in progress | Curious about tech and business.</text>
+  
+    <g>
+      <rect x="170" y="158" width="80" height="26" rx="13" fill="#0b1220" stroke="#2f4a7a" stroke-width="1"/>
+      <text x="210.0" y="175" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Swift</text>
+      <animate attributeName="opacity" values="0;1" dur=".5s" begin="0.0s" fill="freeze"/>
+    </g>
+    <g>
+      <rect x="264" y="158" width="80" height="26" rx="13" fill="#0b1220" stroke="#2f4a7a" stroke-width="1"/>
+      <text x="304.0" y="175" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">HTML</text>
+      <animate attributeName="opacity" values="0;1" dur=".5s" begin="0.15s" fill="freeze"/>
+    </g>
+    <g>
+      <rect x="358" y="158" width="104" height="26" rx="13" fill="#0b1220" stroke="#2f4a7a" stroke-width="1"/>
+      <text x="410.0" y="175" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">JavaScript</text>
+      <animate attributeName="opacity" values="0;1" dur=".5s" begin="0.3s" fill="freeze"/>
+    </g>
+    <g>
+      <rect x="476" y="158" width="70" height="26" rx="13" fill="#0b1220" stroke="#2f4a7a" stroke-width="1"/>
+      <text x="511.0" y="175" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">CSS</text>
+      <animate attributeName="opacity" values="0;1" dur=".5s" begin="0.44999999999999996s" fill="freeze"/>
+    </g>
+  <!-- stars -->
+  <text x="718" y="108" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#3b82f6">1</text>
+  <text x="742" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="2.5" fill="#7b8aa3">TOTAL STARS</text>
+  <circle cx="752" cy="68" r="3" fill="#3b82f6" opacity=".8">
+    <animate attributeName="opacity" values=".8;.2;.8" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="794" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#475569">mananrh</text>
+</svg>
